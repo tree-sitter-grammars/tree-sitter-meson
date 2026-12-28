@@ -14,9 +14,6 @@ importers:
       node-gyp-build:
         specifier: ^4.8.0
         version: 4.8.4
-      tree-sitter:
-        specifier: ^0.25.1
-        version: 0.25.1
     devDependencies:
       prebuildify:
         specifier: ^6.0.0
@@ -24,9 +21,12 @@ importers:
       prettier:
         specifier: ^2.7.1
         version: 2.8.8
+      tree-sitter:
+        specifier: ^0.25.0
+        version: 0.25.1
       tree-sitter-cli:
-        specifier: ^0.25.1
-        version: 0.25.10
+        specifier: ^0.27.3
+        version: 0.27.3
 
 packages:
 
@@ -120,8 +120,8 @@ packages:
     resolution: {integrity: sha512-ujeqbceABgwMZxEJnk2HDY2DlnUZ+9oEcb1KzTVfYHio0UE6dG71n60d8D2I4qNvleWrrXpmjpt7vZeF1LnMZQ==}
     engines: {node: '>=6'}
 
-  tree-sitter-cli@0.25.10:
-    resolution: {integrity: sha512-KoebQguKMCIghisEOdA372TIbrUl0kdnfZ9YQIBRAeOvNSKe85XbU4LuFW7hduRUwJj0rAG7pX5wo9sZhbBF1g==}
+  tree-sitter-cli@0.27.3:
+    resolution: {integrity: sha512-y3DOGnPU0zSEEyKRAr5gdJdmKxZ29l5tGjg0egOEt+Whcdsqdm2bEpDpEe3IEZspCXIYipu09dDpO+jMRH5RzQ==}
     engines: {node: '>=12.0.0'}
     hasBin: true
 
@@ -230,7 +230,7 @@ snapshots:
       inherits: 2.0.4
       readable-stream: 3.6.2
 
-  tree-sitter-cli@0.25.10: {}
+  tree-sitter-cli@0.27.3: {}
 
   tree-sitter@0.25.1:
     dependencies:

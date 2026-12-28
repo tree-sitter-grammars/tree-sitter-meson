@@ -1,4 +1,4 @@
-module.exports = {
+export default {
   //...commandNames(...commands),
   if_condition: ($) =>
     seq(
