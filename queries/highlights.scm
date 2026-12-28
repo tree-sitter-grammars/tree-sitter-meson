@@ -1,5 +1,7 @@
 (comment) @comment
-(number) @number 
+
+(number) @number
+
 (bool) @boolean
 
 [
@@ -7,43 +9,44 @@
   ")"
   "{"
   "}"
-	"["
-	"]"
-]
-@punctuation.bracket
+  "["
+  "]"
+] @punctuation.bracket
 
 [
   "="
-	"=="
-	"and"
-	"+"
-	"!="
-	"+="
-	"not"
+  "=="
+  "and"
+  "+"
+  "!="
+  "+="
+  "not"
 ] @operator
 
 [
-"if"
-"elif"
-"else"
-"endif"
-
+  "if"
+  "elif"
+  "else"
+  "endif"
 ] @conditional
+
 [
-"foreach"
-"endforeach"
-(keyword_break)
-(keyword_continue)
+  "foreach"
+  "endforeach"
+  (keyword_break)
+  (keyword_continue)
 ] @repeat
 
-;;; format
+; format
 (string) @string
-["@"] @keyword
+
+"@" @keyword
 
 (expression_statement
-	object: (identifier) @variable)
+  object: (identifier) @variable)
+
 (normal_command
-	command: (identifier) @function)
+  command: (identifier) @function)
 
 (pair
-	key: (identifier) @property)
+  key: (identifier) @property)
