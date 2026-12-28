@@ -1,7 +1,7 @@
-const base = require("./grammar/base");
-const operation = require("./grammar/operation");
-const closure = require("./grammar/closure");
-module.exports = grammar({
+import base from "./grammar/base.js";
+import operation from "./grammar/operation.js";
+import closure from "./grammar/closure.js";
+export default grammar({
   name: "meson",
   conflicts: ($) => [
     [$._logic_unit, $.normal_command],

@@ -1,4 +1,4 @@
-module.exports = {
+export default {
   //_command_invocation: ($) =>
   //  choice(
   //    $.normal_command,
